@@ -2,10 +2,10 @@ import { useRef } from "react";
 import { motion, useInView } from "motion/react";
 
 const OPTIONS = [
-  { label: "Convolutional Neural Network", highlighted: false },
-  { label: "Transformer", highlighted: true },
-  { label: "Recurrent LSTM", highlighted: false },
-  { label: "Diffusion Model", highlighted: false },
+  { label: "Redux/Context API", highlighted: false },
+  { label: "LangChain Memory", highlighted: false },
+  { label: "Vector Database", highlighted: false },
+  { label: "Stateful WebSockets", highlighted: true },
 ];
 
 const QuizSection = () => {
@@ -29,7 +29,7 @@ const QuizSection = () => {
           <div className="w-full flex flex-col">
             {/* Top bar */}
             <div className="flex items-center justify-between text-zinc-500 text-xs sm:text-sm font-sans font-medium">
-              <span>AI Awareness Quiz</span>
+              <span>AI Developer Assessment</span>
               <span>Question 3 / 20</span>
             </div>
 
@@ -41,8 +41,8 @@ const QuizSection = () => {
             {/* Question card */}
             <div className="bg-white/80 border border-black/[0.05] shadow-sm rounded-2xl p-6 md:p-8 max-w-2xl w-full mx-auto mt-8">
               <p className="text-zinc-900 text-base md:text-lg font-display font-semibold">
-                Which architecture introduced the &lsquo;attention is all you
-                need&rsquo; mechanism?
+                Which state-management approach is most efficient for an
+                autonomous, multi-agent negotiation system?
               </p>
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
                 {OPTIONS.map((opt) => (
@@ -67,11 +67,10 @@ const QuizSection = () => {
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
               <div className="bg-white/80 border border-black/[0.05] shadow-sm rounded-2xl p-6 md:p-8 max-w-md w-full">
                 <p className="text-zinc-400 text-xs tracking-widest uppercase mb-2 font-sans font-bold">
-                  Beta Challenge
+                  Developer Assessment
                 </p>
                 <p className="text-zinc-600 text-xs sm:text-sm leading-relaxed font-sans font-medium">
-                  20 adaptive questions. Real-time scoring. Your rank among the
-                  cohort — visible the second you finish.
+                  20 scenario-based challenges testing React, Node.js, and LLM integrations. Get your rank instantly.
                 </p>
               </div>
               <motion.button
@@ -79,7 +78,7 @@ const QuizSection = () => {
                 whileTap={{ scale: 0.95 }}
                 className="bg-[#1a1a1a] hover:bg-black text-white rounded-full px-8 py-3.5 text-sm font-sans font-semibold self-start md:self-auto shadow-md transition-all duration-200"
               >
-                Start the Quiz
+                Start the Challenge
               </motion.button>
             </div>
           </div>

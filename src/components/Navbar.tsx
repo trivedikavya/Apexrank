@@ -78,20 +78,12 @@ export default function Navbar() {
         {/* Right (Cols 10-12): Right Actions & Mobile Toggle */}
         <div className="col-span-6 md:col-span-3 flex items-center justify-end gap-6">
           <a
-            href="https://apex-rank.web.app/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden md:inline-block text-sm font-sans font-semibold text-[#1a1a1a] hover:opacity-85 transition-opacity duration-200"
-          >
-            Login
-          </a>
-          <a
             href="https://chat.whatsapp.com/Ep8Unwb9y7cDquOXEcZK59"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden md:inline-flex items-center justify-center bg-[#1a1a1a] text-white text-sm font-sans font-semibold px-6 py-2.5 rounded-full hover:bg-black/90 active:scale-95 transition-all duration-200 shadow-sm"
           >
-            Join Beta →
+            Take Assessment
           </a>
 
           {/* Hamburger Icon */}
@@ -161,24 +153,15 @@ export default function Navbar() {
                 Community
               </button>
 
-              <div className="flex items-center justify-between mt-4">
-                <a
-                  href="https://apex-rank.web.app/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  onClick={() => setIsOpen(false)}
-                  className="text-sm font-sans font-semibold text-[#1a1a1a] hover:opacity-85 transition-opacity"
-                >
-                  Login
-                </a>
+              <div className="mt-4">
                 <a
                   href="https://chat.whatsapp.com/Ep8Unwb9y7cDquOXEcZK59"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setIsOpen(false)}
-                  className="bg-[#1a1a1a] text-white text-sm font-sans font-semibold px-6 py-2.5 rounded-full hover:bg-black/90 active:scale-95 transition-all shadow-sm"
+                  className="bg-[#1a1a1a] text-white text-sm font-sans font-semibold px-6 py-2.5 rounded-full hover:bg-black/90 active:scale-95 transition-all shadow-sm block text-center"
                 >
-                  Join Beta →
+                  Take Assessment
                 </a>
               </div>
             </div>

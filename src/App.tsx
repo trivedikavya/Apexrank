@@ -30,7 +30,7 @@ export default function App() {
           rel="noopener noreferrer"
           className="text-zinc-950 font-sans font-bold hover:opacity-85 transition-opacity cursor-pointer inline-block"
         >
-          Take the quiz &rarr;
+          Take the assessment &rarr;
         </a>
       </div>
     </div>
