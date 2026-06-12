@@ -26,9 +26,12 @@ export default function Hero() {
             <span className="text-[#8e8e8e] inline-flex items-center flex-wrap">
               through{" "}
               {/* Rank Icon UI Element (Pill with upward trending arrow) */}
-              <span
+              <a
+                href="https://chat.whatsapp.com/Ep8Unwb9y7cDquOXEcZK59"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-[18px] h-[11px] sm:w-[28px] sm:h-[16px] md:w-[32px] md:h-[20px] lg:w-[48px] lg:h-[28px] border-[1.5px] md:border-[2.5px] border-[#1a1a1a] rounded-full inline-flex items-center justify-center mx-1.5 md:mx-2 lg:mx-3 align-middle bg-transparent hover:scale-110 active:scale-95 transition-transform duration-300 cursor-pointer shadow-sm"
-                title="rank signal"
+                title="Join our WhatsApp Community"
               >
                 <svg
                   viewBox="0 0 24 24"
@@ -43,10 +46,15 @@ export default function Hero() {
                     strokeLinejoin="round"
                   />
                 </svg>
-              </span>{" "}
+              </a>{" "}
               live, adaptive engineering challenges.
             </span>
           </motion.h1>
+
+          {/* CTA Button */}
+          <div className="mt-8 md:mt-10">
+            
+          </div>
         </div>
 
         {/* Right Column: Contained AI Face Video */}

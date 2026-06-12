@@ -20,13 +20,6 @@ export default function Navbar() {
     },
   };
 
-  const handleScrollToSection = (id: string) => {
-    setIsOpen(false);
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
 
   return (
     <nav className="fixed top-0 left-0 w-full z-50 py-6 md:py-10 bg-gradient-to-b from-[#f1f1f1]/80 to-transparent backdrop-blur-[2px]">
@@ -48,31 +41,29 @@ export default function Navbar() {
         {/* Center (Cols 4-9): Desktop Nav Links */}
         <div className="hidden md:flex col-span-6 justify-center items-center gap-8">
           <a
-            href="https://apex-rank.web.app/"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#quiz"
             className="text-sm font-sans font-semibold text-[#1a1a1a]/60 hover:text-[#1a1a1a] transition-colors duration-200"
           >
             Quiz
           </a>
-          <button
-            onClick={() => handleScrollToSection("leaderboard")}
-            className="text-sm font-sans font-semibold text-[#1a1a1a]/60 hover:text-[#1a1a1a] transition-colors duration-200 cursor-pointer"
+          <a
+            href="#leaderboard"
+            className="text-sm font-sans font-semibold text-[#1a1a1a]/60 hover:text-[#1a1a1a] transition-colors duration-200"
           >
             Leaderboard
-          </button>
-          <button
-            onClick={() => handleScrollToSection("how-it-works")}
-            className="text-sm font-sans font-semibold text-[#1a1a1a]/60 hover:text-[#1a1a1a] transition-colors duration-200 cursor-pointer"
+          </a>
+          <a
+            href="#how-it-works"
+            className="text-sm font-sans font-semibold text-[#1a1a1a]/60 hover:text-[#1a1a1a] transition-colors duration-200"
           >
             How It Works
-          </button>
-          <button
-            onClick={() => handleScrollToSection("community")}
-            className="text-sm font-sans font-semibold text-[#1a1a1a]/60 hover:text-[#1a1a1a] transition-colors duration-200 cursor-pointer"
+          </a>
+          <a
+            href="#community"
+            className="text-sm font-sans font-semibold text-[#1a1a1a]/60 hover:text-[#1a1a1a] transition-colors duration-200"
           >
             Community
-          </button>
+          </a>
         </div>
 
         {/* Right (Cols 10-12): Right Actions & Mobile Toggle */}
@@ -126,32 +117,33 @@ export default function Navbar() {
           >
             <div className="flex flex-col px-8 py-8 gap-5">
               <a
-                href="https://apex-rank.web.app/"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="#quiz"
                 onClick={() => setIsOpen(false)}
                 className="text-[#1a1a1a]/70 hover:text-[#1a1a1a] text-base font-sans font-semibold transition-colors py-1.5 border-b border-black/[0.03]"
               >
                 Quiz
               </a>
-              <button
-                onClick={() => handleScrollToSection("leaderboard")}
+              <a
+                href="#leaderboard"
+                onClick={() => setIsOpen(false)}
                 className="text-left text-[#1a1a1a]/70 hover:text-[#1a1a1a] text-base font-sans font-semibold transition-colors py-1.5 border-b border-black/[0.03] cursor-pointer"
               >
                 Leaderboard
-              </button>
-              <button
-                onClick={() => handleScrollToSection("how-it-works")}
+              </a>
+              <a
+                href="#how-it-works"
+                onClick={() => setIsOpen(false)}
                 className="text-left text-[#1a1a1a]/70 hover:text-[#1a1a1a] text-base font-sans font-semibold transition-colors py-1.5 border-b border-black/[0.03] cursor-pointer"
               >
                 How It Works
-              </button>
-              <button
-                onClick={() => handleScrollToSection("community")}
+              </a>
+              <a
+                href="#community"
+                onClick={() => setIsOpen(false)}
                 className="text-left text-[#1a1a1a]/70 hover:text-[#1a1a1a] text-base font-sans font-semibold transition-colors py-1.5 border-b border-black/[0.03] cursor-pointer"
               >
                 Community
-              </button>
+              </a>
 
               <div className="mt-4">
                 <a
