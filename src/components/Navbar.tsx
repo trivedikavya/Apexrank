@@ -147,7 +147,7 @@ export default function Navbar() {
 
               <div className="mt-4">
                 <a
-                  href="https://chat.whatsapp.com/Ep8Unwb9y7cDquOXEcZK59"
+                  href="https://apexpilot.vercel.app/"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setIsOpen(false)}

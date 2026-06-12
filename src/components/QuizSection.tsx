@@ -73,13 +73,16 @@ const QuizSection = () => {
                   20 scenario-based challenges testing React, Node.js, and LLM integrations. Get your rank instantly.
                 </p>
               </div>
-              <motion.button
-                whileHover={{ scale: 1.05 }}
-                whileTap={{ scale: 0.95 }}
-                className="bg-[#1a1a1a] hover:bg-black text-white rounded-full px-8 py-3.5 text-sm font-sans font-semibold self-start md:self-auto shadow-md transition-all duration-200"
-              >
-                Start the Challenge
-              </motion.button>
+              <motion.a
+  href="https://apex-rank.web.app/"
+  target="_blank"
+  rel="noopener noreferrer"
+  whileHover={{ scale: 1.05 }}
+  whileTap={{ scale: 0.95 }}
+  className="bg-[#1a1a1a] hover:bg-black text-white rounded-full px-8 py-3.5 text-sm font-sans font-semibold self-start md:self-auto shadow-md transition-all duration-200 inline-block text-center cursor-pointer"
+>
+  Start the Challenge
+</motion.a>
             </div>
           </div>
         </motion.div>
